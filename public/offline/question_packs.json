@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "packs": {
+    "backend-developer": {
+      "beginner": [
+        "What programming languages are you familiar with?",
+        "Explain what an API is in simple terms.",
+        "How do you handle errors in your code?",
+        "What is the difference between SQL and NoSQL databases?",
+        "Describe your experience working with version control."
+      ],
+      "intermediate": [
+        "Explain the difference between REST and GraphQL APIs.",
+        "How would you design a caching strategy for a high-traffic application?",
+        "Tell me about a time you had to optimize database performance.",
+        "How do you ensure code quality and maintainability?",
+        "Describe your experience with microservices architecture."
+      ],
+      "advanced": [
+        "How would you design a system that handles millions of requests per second?",
+        "Explain your approach to distributed system design.",
+        "How do you handle data consistency in microservices?",
+        "Describe a complex architectural decision you made and its impact.",
+        "How do you approach performance optimization at scale?"
+      ]
+    },
+    "frontend-developer": {
+      "beginner": [
+        "What is the difference between HTML, CSS, and JavaScript?",
+        "How do you make a website responsive?",
+        "What is the Document Object Model (DOM)?",
+        "Explain what a component is in React.",
+        "How do you debug frontend code?"
+      ],
+      "intermediate": [
+        "What are the key differences between React and Vue.js?",
+        "How would you optimize the performance of a React application?",
+        "Explain your approach to responsive design.",
+        "How do you manage state in large-scale frontend applications?",
+        "Describe a challenging UI problem you solved."
+      ],
+      "advanced": [
+        "How do you architect a large-scale frontend application?",
+        "Explain your approach to micro-frontend architecture.",
+        "How do you optimize bundle size and loading performance?",
+        "Describe your experience with server-side rendering.",
+        "How do you handle complex state management scenarios?"
+      ]
+    },
+    "product-manager": {
+      "beginner": [
+        "What does a product manager do?",
+        "How do you gather requirements from stakeholders?",
+        "What metrics would you use to measure product success?",
+        "Describe your ideal product development process.",
+        "How do you communicate with engineering teams?"
+      ],
+      "intermediate": [
+        "How do you prioritize features when resources are limited?",
+        "Tell me about a product launch that didn't go as planned.",
+        "How do you gather and incorporate user feedback?",
+        "Describe your approach to creating a product roadmap.",
+        "How do you measure the success of a product feature?"
+      ],
+      "advanced": [
+        "How do you drive product strategy across multiple teams?",
+        "Describe a pivotal product decision you influenced.",
+        "How do you balance technical debt with new features?",
+        "What's your approach to market positioning?",
+        "How do you manage stakeholder expectations for long-term projects?"
+      ]
+    },
+    "default": {
+      "beginner": [
+        "Tell me about yourself.",
+        "What are your strengths and weaknesses?",
+        "Why are you interested in this position?",
+        "Describe your ideal work environment.",
+        "How do you handle feedback?"
+      ],
+      "intermediate": [
+        "Tell me about a challenging project you completed.",
+        "How do you handle conflict in the workplace?",
+        "Describe your approach to problem-solving.",
+        "Where do you see yourself in five years?",
+        "What motivates you professionally?"
+      ],
+      "advanced": [
+        "Describe a time you led a major initiative.",
+        "How do you mentor and develop team members?",
+        "What's your approach to strategic planning?",
+        "How do you handle ambiguity in decision-making?",
+        "Describe your leadership philosophy."
+      ]
+    }
+  }
+}
